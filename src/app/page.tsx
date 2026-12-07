@@ -5,6 +5,8 @@ export default function Page() {
     <div>
       <TimeTable />;
       aaa
+      aaa
+      aaa
     </div>
   );
 }
